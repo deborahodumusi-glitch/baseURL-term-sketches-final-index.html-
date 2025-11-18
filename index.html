@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Deborah Odumusi - Three Visualization Proposals (Draft)</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.6; background-color: #f9f9f9; }
+        h1 { text-align: center; color: #333; }
+        h2 { border-bottom: 2px solid #555; padding-bottom: 5px; color: #555; margin-top: 30px; }
+        .proposal { background-color: #fff; padding: 15px 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #ddd; }
+        .proposal ul { list-style-type: disc; padding-left: 20px; }
+        .proposal li strong { display: inline-block; width: 250px; font-weight: bold; }
+        a { color: #007bff; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+
+<body>
+    <h1>Term Project Visualization Proposals: Draft Submission</h1>
+    
+    <h2 style="border-bottom: 2px solid #333;">Data Description</h2>
+    <p>The core of this project explores how my evening routine and sleep quantity impact my morning rest level and energy. I collected the following three primary variables:</p>
+    <ul>
+        <li><strong>Evening Phone Use:</strong> Time spent on phone in the two hours before bed (Units: minutes).</li>
+        <li><strong>Sleep Duration:</strong> Total hours of sleep tracked each night (Units: hours).</li>
+        <li><strong>Morning Restfulness Rating:</strong> Subjective rating of how rested I feel (Units: scale 1 to 5).</li>
+    </ul>
+    <p>Approximate data ranges collected so far:</p>
+    <ul>
+        <li><strong>Phone Use:</strong> Estimated range 30 to 240 minutes.</li>
+        <li><strong>Sleep Duration:</strong> Estimated range 5.0 to 8.5 hours.</li>
+        <li><strong>Rest Rating:</strong> Estimated range 1 to 5.</li>
+    </ul>
+
+    <hr>
+
+    <div class="proposal">
+        <h3>Proposal 1: Scatterplot Variant (sketch1.pdf)</h3>
+        <p><strong>Hypothesis:</strong> As my Evening Phone Use increases, my Morning Rest Level decreases. <br> Extension: This negative relationship is less severe when my Total Sleep Duration (Color) is longer.</p>
+        <p><strong>Specific Data Elements Used:</strong></p>
+        <ul>
+            <li><strong>Evening Phone Use</strong>: (minutes, Range 30-240)</li>
+            <li><strong>Morning Rest Level</strong>: (rating, Range 1-5)</li>
+            <li><strong>Sleep Duration</strong>: (hours, Range 5.0-8.5)</li>
+        </ul>
+        <p><strong>Data Representation:</strong></p>
+        <ul>
+            <li><strong>X-Axis:</strong> Evening Phone Use</li>
+            <li><strong>Y-Axis:</strong> Morning Rest Level</li>
+            <li><strong>Fill Color:</strong> Sleep Duration (Sequential Scale: Light Blue for 5.0 hrs, Dark Blue for 8.5 hrs).</li>
+        </ul>
+        <p><strong>Sketch Link:</strong> <a href="sketch1.pdf">sketch1.pdf</a></p>
+    </div>
+
+    <div class="proposal">
+        <h3>Proposal 2: Parallel Coordinates Plot (sketch2.pdf)</h3>
+        <p><strong>Question:</strong> How do Sleep Duration, Morning Rest Level, and Evening Phone Use align across each observation, and is there a difference between Weekdays and Weekends?</p>
+        <p><strong>Specific Data Elements Used:</strong></p>
+        <ul>
+            <li><strong>Sleep Duration</strong>: (hours, Range 5.0-8.5)</li>
+            <li><strong>Morning Rest Level</strong>: (rating, Range 1-5)</li>
+            <li><strong>Evening Phone Use</strong>: (minutes, Range 30-240)</li>
+            <li>Day Type (New Factor): (Categorical, Weekday/Weekend)</li>
+        </ul>
+        <p><strong>Data Representation:</strong></p>
+        <ul>
+            <li><strong>Parallel Axes:</strong> Three vertical axes for the three quantitative factors.</li>
+            <li><strong>Line Path:</strong> Connects the three axes for each day's observation.</li>
+            <li><strong>Line Color:</strong> Categorical color coding based on Day Type (e.g., Red for Weekday, Green for Weekend).</li>
+        </ul>
+        <p><strong>Sketch Link:</strong> <a href="sketch2.pdf">sketch2.pdf</a></p>
+    </div>
+    
+    <div class="proposal">
+        <h3>Proposal 3: Creative Radial Plot (sketch3.pdf)</h3>
+        <p><strong>Question:</strong> Is there a visual difference in the Daily Time-Cycle (Phone Use Peak) between days with a high vs. low Rest Level?</p>
+        <p><strong>Specific Data Elements Used:</strong></p>
+        <ul>
+            <li><strong>Morning Rest Level</strong>: (rating, Range 1-5)</li>
+            <li><strong>Sleep Duration</strong>: (hours, Range 5.0-8.5)</li>
+            <li>Time of Day for Phone Use Peak (New Factor): (Time, Range 8 PM - 12 AM)</li>
+        </ul>
+        <p><strong>Data Representation:</strong></p>
+        <ul>
+            <li><strong>Radial Position (Angle):</strong> Time of Phone Use Peak (clock face).</li>
+            <li><strong>Radial Distance:</strong> Distance from center proportional to Sleep Duration.</li>
+            <li><strong>Shape Size:</strong> Size of the point proportional to the Morning Rest Level.</li>
+        </ul>
+        <p><strong>Sketch Link:</strong> <a href="sketch3.pdf">sketch3.pdf</a></p>
+    </div>
+</body>
+</html>
